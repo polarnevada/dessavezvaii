@@ -1,0 +1,74 @@
+body{
+    margin:0;
+    padding:0;
+    background-image: url("fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:100vh;
+    overflow:hidden;
+    font-family: Arial, sans-serif;
+}
+
+.caixa{
+    text-align:center;
+    margin-top:150px;
+}
+
+h1{
+    color:white;
+    font-size:40px;
+    text-shadow:2px 2px 6px black;
+    margin:20px;
+}
+
+button{
+    font-size:28px;
+    padding:15px 30px;
+    margin:20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+#sim{
+    background:white;
+}
+
+#nao{
+    position:absolute;
+}
+
+#final{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(#001,#114);
+    text-align:center;
+}
+
+.tentaculos{
+    font-size:80px;
+    margin-top:180px;
+    animation: subir 2s;
+}
+
+.cartaz{
+    margin:auto;
+    margin-top:30px;
+    background:rgba(255,255,255,0.9);
+    width:70%;
+    padding:20px;
+    border-radius:20px;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(300px);
+    }
+    to{
+        transform:translateY(0px);
+    }
+}
